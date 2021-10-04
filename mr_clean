@@ -1,0 +1,1 @@
+find . -type d -name "*#" -delete -o -name "*~" -delete -o -name "#*" -delete
